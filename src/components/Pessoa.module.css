@@ -1,0 +1,10 @@
+.pessoaContainer{
+    background-color: #b72000;
+    border: 1px solid #b20000;
+}
+
+.pessoaContent{
+    color: wheat;
+    font-family: Verdana;
+    font-size: 20px;
+}
